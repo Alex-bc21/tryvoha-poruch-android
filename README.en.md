@@ -20,7 +20,7 @@ This release preserves the signed APK from the September 2026 project. Package: 
 
 **This information indicator does not replace official alerts.** Follow official warnings and instructions. Current network sources, GPS and background updates have not been retested on a device for this archived release.
 
-As of 7 December 2026, a new Phone/Wear **1.2.0-dev version is under development**. Its features are not included in the 1.0.5 APK linked above. A new public release will follow the required completion checks.
+As of 21 December 2026, the verified status of the separate development is **Phone 1.2.2-dev and Wear 1.2.1-dev; a public release is not ready**. Installation and verification of Wear, current-version screen-off testing, and prolonged background and battery checks for this pair remain incomplete. Its features are not included in the 1.0.5 APK linked above.
 
 ## Installation
 
@@ -46,4 +46,4 @@ The script creates its own local key if one is missing. The original signing key
 
 APK signature/integrity, Java/resource compilation and `ThreatRepositorySelfTest` were checked. These checks do not establish source freshness or reliable background delivery.
 
-Detailed historical documents are currently in Russian: [user guide](USER-GUIDE.md), [data and permissions](PRIVACY.md), [verification report](VERIFICATION.md). Signing keys and personal data are excluded from the public project. The owner has not yet selected a separate code license.
+Documentation is available in Ukrainian and English: [user guide](USER-GUIDE.en.md), [data and permissions](PRIVACY.en.md), [verification report](VERIFICATION.en.md). Signing keys and personal data are excluded from the public project. The owner has not yet selected a separate code license.

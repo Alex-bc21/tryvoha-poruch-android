@@ -1,18 +1,28 @@
-# Проверка 24 ноября 2026
+# Перевірки — Тривога поруч 1.0.5
 
-Публикуются исходные APK, скачанные вместе с соответствующими исходниками из сохранённого чата. Публикуемый ZIP очищен от ключей подписи и кэшей. Проверка компиляции выполнена отдельно без изменения кода; для WFF использован установленный Android SDK 36.1. Повторного прогона на устройстве и текущей проверки WFF XSD не было. Исторический VALIDATION.md, если присутствует, относится к сентябрю.
+**[English](VERIFICATION.en.md)** · [Огляд і завантаження](README.md)
 
-```json
-{
-  "tryvoha": {
-    "compilation": "PASS",
-    "signature": "Signer #1 certificate DN: CN=Tryvoha Poruch, O=Local Build, C=UA\nSigner #1 certificate SHA-256 digest: ada970954ccb3df9745fddeb061787b603a00e1b2abc8d0eedb7f1cd868871c4\nSigner #1 certificate SHA-1 digest: 40c58ffa0d5236702d352422998ceba0a412e015\nSigner #1 certificate MD5 digest: 31f74c4ba052dceb125e0dcaad984237\n",
-    "metadata": [
-      "package: name='com.sasha.tryvohaporuch' versionCode='6' versionName='1.0.5' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
-      "sdkVersion:'26'",
-      "targetSdkVersion:'35'"
-    ],
-    "apk_sha256": "7aa2aa95c8e69aaca3d638852af81320cd179bcec9be0dcede667047f2da933e"
-  }
-}
-```
+## Історична перевірка: 24 листопада 2026 року
+
+Опубліковано оригінальний підписаний APK, отриманий разом із відповідними вихідними файлами зі збереженого чату. Публічний ZIP очищено від ключів підпису й кешів. Компіляцію перевірено окремо без зміни коду; опублікований APK не замінювався результатом цього складання.
+
+Зафіксовано успішну компіляцію Java/ресурсів, перевірку підпису й цілісності APK та `ThreatRepositorySelfTest`. Повторного прогону на пристрої не було. Актуальність мережевих джерел, роботу GPS, надійність фонових оновлень і тривале споживання батареї ці перевірки не підтверджують.
+
+| Параметр | Значення |
+|---|---|
+| Пакет | `com.sasha.tryvohaporuch` |
+| versionName / versionCode | `1.0.5` / `6` |
+| minSdk / targetSdk / compileSdk | `26` / `35` / `35` |
+| Сертифікат | `CN=Tryvoha Poruch, O=Local Build, C=UA` |
+| SHA-256 сертифіката | `ada970954ccb3df9745fddeb061787b603a00e1b2abc8d0eedb7f1cd868871c4` |
+| SHA-256 Phone APK | `7aa2aa95c8e69aaca3d638852af81320cd179bcec9be0dcede667047f2da933e` |
+
+## Межі цього звіту
+
+- Це звіт про Phone APK 1.0.5. Він не підтверджує готовність нової розробки Phone/Wear.
+- У вихідному архіві є Wear-модуль 1.1.1, але його APK не опубліковано в цьому випуску.
+- Згадки WFF, Android SDK 36.1 і XSD у попередньому спільному звіті стосувалися окремих циферблатів. Вони не є перевіркою цього Phone APK.
+- Історичний `VALIDATION.md`, якщо він є в архіві, описує перевірки вересня, а не новий прогін.
+- Пакет відрізняється від Google Play `ua.yermolenko.tryvoha`.
+
+21 грудня 2026 року оновлено українську й англійську документацію. Застосунок не перебудовувався, нові тести не запускалися. Версію, тег і файли випуску збережено.
